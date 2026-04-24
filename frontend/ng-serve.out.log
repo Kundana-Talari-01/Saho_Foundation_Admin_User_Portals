@@ -1,0 +1,31 @@
+
+> saho-admin@0.0.0 start
+> ng serve --host localhost --port 4200
+
+Initial chunk files | Names                     |  Raw size
+styles.css          | styles                    |  97.68 kB | 
+polyfills.js        | polyfills                 |  88.09 kB | 
+main.js             | main                      |  13.28 kB | 
+chunk-XYWAJEBV.js   | -                         |   2.08 kB | 
+chunk-UC5E7MFB.js   | -                         |   1.74 kB | 
+
+                    | Initial total             | 202.87 kB
+
+Lazy chunk files    | Names                     |  Raw size
+chunk-GF4Y632B.js   | student-form-component    |  32.46 kB | 
+chunk-TZ6XBEEQ.js   | dashboard-component       |  25.69 kB | 
+chunk-OFMLK4ZQ.js   | student-profile-component |  25.50 kB | 
+chunk-OOFH2NFC.js   | student-list-component    |  23.49 kB | 
+chunk-SK7VRJZW.js   | sponsor-list-component    |  19.22 kB | 
+chunk-T7L2C4AB.js   | student-profile-component |  16.20 kB | 
+chunk-W7MS2UOK.js   | sponsor-form-component    |  13.84 kB | 
+chunk-4UDKJKJP.js   | student-login-component   |  10.14 kB | 
+chunk-LCL66RJG.js   | login-component           |   9.36 kB | 
+chunk-KNLJVK6T.js   | -                         |   1.74 kB | 
+chunk-LHG4CCDP.js   | -                         |   1.23 kB | 
+chunk-VKTCUSH5.js   | -                         |   1.09 kB | 
+
+Application bundle generation complete. [6.443 seconds]
+
+Watch mode enabled. Watching for file changes...
+  ➜  Local:   http://localhost:4200/
